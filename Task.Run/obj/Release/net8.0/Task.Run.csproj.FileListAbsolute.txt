@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\Task.Run\bin\Release\net8.0\Task.Run.exe
+C:\Users\hi\source\repos\WFLevel2\Task.Run\bin\Release\net8.0\Task.Run.deps.json
+C:\Users\hi\source\repos\WFLevel2\Task.Run\bin\Release\net8.0\Task.Run.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\Task.Run\bin\Release\net8.0\Task.Run.dll
+C:\Users\hi\source\repos\WFLevel2\Task.Run\bin\Release\net8.0\Task.Run.pdb
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.dll
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\refint\Task.Run.dll
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.pdb
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\Task.Run.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\Task.Run\obj\Release\net8.0\ref\Task.Run.dll

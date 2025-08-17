@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\bin\Release\net8.0\ParameterizedThread.exe
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\bin\Release\net8.0\ParameterizedThread.deps.json
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\bin\Release\net8.0\ParameterizedThread.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\bin\Release\net8.0\ParameterizedThread.dll
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\bin\Release\net8.0\ParameterizedThread.pdb
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.dll
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\refint\ParameterizedThread.dll
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.pdb
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ParameterizedThread.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ParameterizedThread\obj\Release\net8.0\ref\ParameterizedThread.dll

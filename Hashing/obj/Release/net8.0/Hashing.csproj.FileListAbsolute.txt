@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\Hashing\bin\Release\net8.0\Hashing.exe
+C:\Users\hi\source\repos\WFLevel2\Hashing\bin\Release\net8.0\Hashing.deps.json
+C:\Users\hi\source\repos\WFLevel2\Hashing\bin\Release\net8.0\Hashing.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\Hashing\bin\Release\net8.0\Hashing.dll
+C:\Users\hi\source\repos\WFLevel2\Hashing\bin\Release\net8.0\Hashing.pdb
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.dll
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\refint\Hashing.dll
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.pdb
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\Hashing.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\Hashing\obj\Release\net8.0\ref\Hashing.dll

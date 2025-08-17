@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\bin\Debug\net8.0\UsingStatement_In_C#.exe
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\bin\Debug\net8.0\UsingStatement_In_C#.deps.json
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\bin\Debug\net8.0\UsingStatement_In_C#.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\bin\Debug\net8.0\UsingStatement_In_C#.dll
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\bin\Debug\net8.0\UsingStatement_In_C#.pdb
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.dll
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\refint\UsingStatement_In_C#.dll
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.pdb
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\UsingStatement_In_C#.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\UsingStatement_In_C#\obj\Debug\net8.0\ref\UsingStatement_In_C#.dll

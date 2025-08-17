@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\bin\Release\net8.0\Permission_to_Write_to_Registry.exe
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\bin\Release\net8.0\Permission_to_Write_to_Registry.deps.json
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\bin\Release\net8.0\Permission_to_Write_to_Registry.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\bin\Release\net8.0\Permission_to_Write_to_Registry.dll
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\bin\Release\net8.0\Permission_to_Write_to_Registry.pdb
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.dll
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\refint\Permission_to_Write_to_Registry.dll
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.pdb
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\Permission_to_Write_to_Registry.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\Permission_to_Write_to_Registry\obj\Release\net8.0\ref\Permission_to_Write_to_Registry.dll

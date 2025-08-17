@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\bin\Debug\net8.0\ActionDelegate.exe
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\bin\Debug\net8.0\ActionDelegate.deps.json
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\bin\Debug\net8.0\ActionDelegate.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\bin\Debug\net8.0\ActionDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\bin\Debug\net8.0\ActionDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\refint\ActionDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ActionDelegate.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ActionDelegate\obj\Debug\net8.0\ref\ActionDelegate.dll

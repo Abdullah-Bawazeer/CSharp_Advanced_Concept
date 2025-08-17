@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\bin\Release\net8.0\OperatorOverloading.exe
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\bin\Release\net8.0\OperatorOverloading.deps.json
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\bin\Release\net8.0\OperatorOverloading.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\bin\Release\net8.0\OperatorOverloading.dll
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\bin\Release\net8.0\OperatorOverloading.pdb
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.dll
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\refint\OperatorOverloading.dll
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.pdb
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\OperatorOverloading.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\OperatorOverloading\obj\Release\net8.0\ref\OperatorOverloading.dll

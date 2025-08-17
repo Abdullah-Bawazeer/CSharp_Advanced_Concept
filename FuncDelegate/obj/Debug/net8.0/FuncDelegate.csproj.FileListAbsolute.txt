@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\bin\Debug\net8.0\FuncDelegate.exe
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\bin\Debug\net8.0\FuncDelegate.deps.json
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\bin\Debug\net8.0\FuncDelegate.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\bin\Debug\net8.0\FuncDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\bin\Debug\net8.0\FuncDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\refint\FuncDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\FuncDelegate.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\FuncDelegate\obj\Debug\net8.0\ref\FuncDelegate.dll

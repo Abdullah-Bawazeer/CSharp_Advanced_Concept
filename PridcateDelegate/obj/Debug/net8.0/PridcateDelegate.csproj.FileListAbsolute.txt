@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\bin\Debug\net8.0\PridcateDelegate.exe
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\bin\Debug\net8.0\PridcateDelegate.deps.json
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\bin\Debug\net8.0\PridcateDelegate.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\bin\Debug\net8.0\PridcateDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\bin\Debug\net8.0\PridcateDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\refint\PridcateDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\PridcateDelegate.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\PridcateDelegate\obj\Debug\net8.0\ref\PridcateDelegate.dll

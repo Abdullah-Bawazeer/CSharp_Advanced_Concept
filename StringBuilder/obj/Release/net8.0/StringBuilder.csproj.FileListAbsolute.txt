@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\bin\Release\net8.0\StringBuilder.exe
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\bin\Release\net8.0\StringBuilder.deps.json
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\bin\Release\net8.0\StringBuilder.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\bin\Release\net8.0\StringBuilder.dll
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\bin\Release\net8.0\StringBuilder.pdb
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.dll
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\refint\StringBuilder.dll
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.pdb
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\StringBuilder.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\StringBuilder\obj\Release\net8.0\ref\StringBuilder.dll

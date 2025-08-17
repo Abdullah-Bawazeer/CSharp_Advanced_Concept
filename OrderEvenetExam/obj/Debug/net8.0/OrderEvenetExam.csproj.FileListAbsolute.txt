@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\bin\Debug\net8.0\OrderEvenetExam.exe
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\bin\Debug\net8.0\OrderEvenetExam.deps.json
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\bin\Debug\net8.0\OrderEvenetExam.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\bin\Debug\net8.0\OrderEvenetExam.dll
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\bin\Debug\net8.0\OrderEvenetExam.pdb
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.dll
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\refint\OrderEvenetExam.dll
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.pdb
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\OrderEvenetExam.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\OrderEvenetExam\obj\Debug\net8.0\ref\OrderEvenetExam.dll

@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\bin\Debug\net8.0\LumdaExpression.exe
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\bin\Debug\net8.0\LumdaExpression.deps.json
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\bin\Debug\net8.0\LumdaExpression.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\bin\Debug\net8.0\LumdaExpression.dll
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\bin\Debug\net8.0\LumdaExpression.pdb
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.dll
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\refint\LumdaExpression.dll
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.pdb
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\LumdaExpression.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\LumdaExpression\obj\Debug\net8.0\ref\LumdaExpression.dll

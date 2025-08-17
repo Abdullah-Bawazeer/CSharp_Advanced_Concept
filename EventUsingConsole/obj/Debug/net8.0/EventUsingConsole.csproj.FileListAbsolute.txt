@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\bin\Debug\net8.0\EventUsingConsole.exe
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\bin\Debug\net8.0\EventUsingConsole.deps.json
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\bin\Debug\net8.0\EventUsingConsole.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\bin\Debug\net8.0\EventUsingConsole.dll
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\bin\Debug\net8.0\EventUsingConsole.pdb
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.dll
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\refint\EventUsingConsole.dll
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.pdb
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\EventUsingConsole.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\EventUsingConsole\obj\Debug\net8.0\ref\EventUsingConsole.dll

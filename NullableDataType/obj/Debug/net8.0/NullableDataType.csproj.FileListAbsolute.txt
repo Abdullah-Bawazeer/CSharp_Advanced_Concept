@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\bin\Debug\net8.0\NullableDataType.exe
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\bin\Debug\net8.0\NullableDataType.deps.json
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\bin\Debug\net8.0\NullableDataType.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\bin\Debug\net8.0\NullableDataType.dll
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\bin\Debug\net8.0\NullableDataType.pdb
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.dll
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\refint\NullableDataType.dll
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.pdb
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\NullableDataType.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\NullableDataType\obj\Debug\net8.0\ref\NullableDataType.dll

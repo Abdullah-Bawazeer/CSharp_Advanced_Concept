@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\bin\Release\net8.0\Parallel.Invoke.exe
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\bin\Release\net8.0\Parallel.Invoke.deps.json
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\bin\Release\net8.0\Parallel.Invoke.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\bin\Release\net8.0\Parallel.Invoke.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\bin\Release\net8.0\Parallel.Invoke.pdb
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\refint\Parallel.Invoke.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.pdb
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\Parallel.Invoke.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.Invoke\obj\Release\net8.0\ref\Parallel.Invoke.dll

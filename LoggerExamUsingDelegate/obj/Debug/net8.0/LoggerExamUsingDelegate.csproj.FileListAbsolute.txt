@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\bin\Debug\net8.0\LoggerExamUsingDelegate.exe
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\bin\Debug\net8.0\LoggerExamUsingDelegate.deps.json
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\bin\Debug\net8.0\LoggerExamUsingDelegate.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\bin\Debug\net8.0\LoggerExamUsingDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\bin\Debug\net8.0\LoggerExamUsingDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\refint\LoggerExamUsingDelegate.dll
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.pdb
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\LoggerExamUsingDelegate.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\LoggerExamUsingDelegate\obj\Debug\net8.0\ref\LoggerExamUsingDelegate.dll

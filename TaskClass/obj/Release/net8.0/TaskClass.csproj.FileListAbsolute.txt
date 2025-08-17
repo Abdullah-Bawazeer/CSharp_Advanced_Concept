@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\TaskClass\bin\Release\net8.0\TaskClass.exe
+C:\Users\hi\source\repos\WFLevel2\TaskClass\bin\Release\net8.0\TaskClass.deps.json
+C:\Users\hi\source\repos\WFLevel2\TaskClass\bin\Release\net8.0\TaskClass.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\TaskClass\bin\Release\net8.0\TaskClass.dll
+C:\Users\hi\source\repos\WFLevel2\TaskClass\bin\Release\net8.0\TaskClass.pdb
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.dll
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\refint\TaskClass.dll
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.pdb
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\TaskClass.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\TaskClass\obj\Release\net8.0\ref\TaskClass.dll

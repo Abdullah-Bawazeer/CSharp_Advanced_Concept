@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\bin\Release\net8.0\SynchronizationExample.exe
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\bin\Release\net8.0\SynchronizationExample.deps.json
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\bin\Release\net8.0\SynchronizationExample.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\bin\Release\net8.0\SynchronizationExample.dll
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\bin\Release\net8.0\SynchronizationExample.pdb
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.dll
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\refint\SynchronizationExample.dll
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.pdb
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\SynchronizationExample.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\SynchronizationExample\obj\Release\net8.0\ref\SynchronizationExample.dll

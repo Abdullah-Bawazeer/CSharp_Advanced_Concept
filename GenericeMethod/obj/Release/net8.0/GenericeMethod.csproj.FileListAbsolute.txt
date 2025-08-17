@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\bin\Release\net8.0\GenericeMethod.exe
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\bin\Release\net8.0\GenericeMethod.deps.json
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\bin\Release\net8.0\GenericeMethod.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\bin\Release\net8.0\GenericeMethod.dll
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\bin\Release\net8.0\GenericeMethod.pdb
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.dll
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\refint\GenericeMethod.dll
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.pdb
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\GenericeMethod.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\GenericeMethod\obj\Release\net8.0\ref\GenericeMethod.dll

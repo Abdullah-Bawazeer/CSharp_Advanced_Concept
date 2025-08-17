@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\bin\Debug\net8.0\EventExPublisherNew.exe
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\bin\Debug\net8.0\EventExPublisherNew.deps.json
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\bin\Debug\net8.0\EventExPublisherNew.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\bin\Debug\net8.0\EventExPublisherNew.dll
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\bin\Debug\net8.0\EventExPublisherNew.pdb
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.dll
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\refint\EventExPublisherNew.dll
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.pdb
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\EventExPublisherNew.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\EventExPublisherNew\obj\Debug\net8.0\ref\EventExPublisherNew.dll

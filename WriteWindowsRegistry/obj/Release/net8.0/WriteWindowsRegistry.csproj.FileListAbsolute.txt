@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\bin\Release\net8.0\WriteWindowsRegistry.exe
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\bin\Release\net8.0\WriteWindowsRegistry.deps.json
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\bin\Release\net8.0\WriteWindowsRegistry.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\bin\Release\net8.0\WriteWindowsRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\bin\Release\net8.0\WriteWindowsRegistry.pdb
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\refint\WriteWindowsRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.pdb
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\WriteWindowsRegistry.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\WriteWindowsRegistry\obj\Release\net8.0\ref\WriteWindowsRegistry.dll

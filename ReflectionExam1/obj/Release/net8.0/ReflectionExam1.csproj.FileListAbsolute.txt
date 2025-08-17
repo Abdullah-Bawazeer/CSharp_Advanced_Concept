@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\bin\Release\net8.0\ReflectionExam1.exe
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\bin\Release\net8.0\ReflectionExam1.deps.json
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\bin\Release\net8.0\ReflectionExam1.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\bin\Release\net8.0\ReflectionExam1.dll
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\bin\Release\net8.0\ReflectionExam1.pdb
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.dll
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\refint\ReflectionExam1.dll
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.pdb
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ReflectionExam1.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ReflectionExam1\obj\Release\net8.0\ref\ReflectionExam1.dll

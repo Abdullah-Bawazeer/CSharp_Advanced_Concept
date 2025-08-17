@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\bin\Debug\net8.0\SerializeToJson.exe
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\bin\Debug\net8.0\SerializeToJson.deps.json
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\bin\Debug\net8.0\SerializeToJson.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\bin\Debug\net8.0\SerializeToJson.dll
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\bin\Debug\net8.0\SerializeToJson.pdb
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.dll
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\refint\SerializeToJson.dll
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.pdb
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\SerializeToJson.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\SerializeToJson\obj\Debug\net8.0\ref\SerializeToJson.dll

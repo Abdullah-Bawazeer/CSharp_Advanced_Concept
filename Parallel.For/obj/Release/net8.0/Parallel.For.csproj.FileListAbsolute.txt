@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\bin\Release\net8.0\Parallel.For.exe
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\bin\Release\net8.0\Parallel.For.deps.json
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\bin\Release\net8.0\Parallel.For.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\bin\Release\net8.0\Parallel.For.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\bin\Release\net8.0\Parallel.For.pdb
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\refint\Parallel.For.dll
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.pdb
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\Parallel.For.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\Parallel.For\obj\Release\net8.0\ref\Parallel.For.dll

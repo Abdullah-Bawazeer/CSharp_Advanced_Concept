@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\bin\Release\net8.0\ThreadClass.exe
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\bin\Release\net8.0\ThreadClass.deps.json
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\bin\Release\net8.0\ThreadClass.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\bin\Release\net8.0\ThreadClass.dll
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\bin\Release\net8.0\ThreadClass.pdb
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.dll
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\refint\ThreadClass.dll
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.pdb
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ThreadClass.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ThreadClass\obj\Release\net8.0\ref\ThreadClass.dll

@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\bin\Release\net8.0\GenericMethods.exe
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\bin\Release\net8.0\GenericMethods.deps.json
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\bin\Release\net8.0\GenericMethods.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\bin\Release\net8.0\GenericMethods.dll
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\bin\Release\net8.0\GenericMethods.pdb
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.dll
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\refint\GenericMethods.dll
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.pdb
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\GenericMethods.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\GenericMethods\obj\Release\net8.0\ref\GenericMethods.dll

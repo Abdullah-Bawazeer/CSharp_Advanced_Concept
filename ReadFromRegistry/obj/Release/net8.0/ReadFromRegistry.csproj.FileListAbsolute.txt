@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\bin\Release\net8.0\ReadFromRegistry.exe
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\bin\Release\net8.0\ReadFromRegistry.deps.json
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\bin\Release\net8.0\ReadFromRegistry.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\bin\Release\net8.0\ReadFromRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\bin\Release\net8.0\ReadFromRegistry.pdb
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\refint\ReadFromRegistry.dll
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.pdb
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ReadFromRegistry.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ReadFromRegistry\obj\Release\net8.0\ref\ReadFromRegistry.dll

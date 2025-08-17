@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\bin\Release\net8.0\TaskAsyncExam.exe
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\bin\Release\net8.0\TaskAsyncExam.deps.json
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\bin\Release\net8.0\TaskAsyncExam.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\bin\Release\net8.0\TaskAsyncExam.dll
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\bin\Release\net8.0\TaskAsyncExam.pdb
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.dll
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\refint\TaskAsyncExam.dll
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.pdb
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\TaskAsyncExam.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\TaskAsyncExam\obj\Release\net8.0\ref\TaskAsyncExam.dll

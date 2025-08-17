@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\bin\Release\net8.0\ObsoleteAttribute.exe
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\bin\Release\net8.0\ObsoleteAttribute.deps.json
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\bin\Release\net8.0\ObsoleteAttribute.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\bin\Release\net8.0\ObsoleteAttribute.dll
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\bin\Release\net8.0\ObsoleteAttribute.pdb
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.dll
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\refint\ObsoleteAttribute.dll
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.pdb
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ObsoleteAttribute.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\ObsoleteAttribute\obj\Release\net8.0\ref\ObsoleteAttribute.dll

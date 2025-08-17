@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Parallel.Invoke/1.0.0": {
+        "runtime": {
+          "Parallel.Invoke.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Parallel.Invoke/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

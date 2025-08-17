@@ -1,0 +1,4 @@
+C:\Users\hi\source\repos\WFLevel2\BinarySerialization\obj\Debug\net8.0\BinarySerialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\BinarySerialization\obj\Debug\net8.0\BinarySerialization.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\BinarySerialization\obj\Debug\net8.0\BinarySerialization.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\BinarySerialization\obj\Debug\net8.0\BinarySerialization.csproj.CoreCompileInputs.cache

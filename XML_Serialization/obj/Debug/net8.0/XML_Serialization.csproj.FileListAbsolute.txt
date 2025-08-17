@@ -1,0 +1,14 @@
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\bin\Debug\net8.0\XML_Serialization.exe
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\bin\Debug\net8.0\XML_Serialization.deps.json
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\bin\Debug\net8.0\XML_Serialization.runtimeconfig.json
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\bin\Debug\net8.0\XML_Serialization.dll
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\bin\Debug\net8.0\XML_Serialization.pdb
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.AssemblyInfoInputs.cache
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.AssemblyInfo.cs
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.csproj.CoreCompileInputs.cache
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.dll
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\refint\XML_Serialization.dll
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.pdb
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\XML_Serialization.genruntimeconfig.cache
+C:\Users\hi\source\repos\WFLevel2\XML_Serialization\obj\Debug\net8.0\ref\XML_Serialization.dll
